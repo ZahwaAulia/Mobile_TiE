@@ -83,6 +83,13 @@
             android:layout_height="wrap_content"
             android:text="Logout"
             app:layout_columnWeight="1" />
+        <Button
+            android:id="@+id/btnTofourteen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Pertemuan_14"
+            app:layout_columnWeight="1" />
+
 
     </androidx.gridlayout.widget.GridLayout>
 

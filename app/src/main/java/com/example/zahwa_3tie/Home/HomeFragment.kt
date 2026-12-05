@@ -9,6 +9,7 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.appcompat.app.AppCompatActivity
 import com.example.zahwa_3tie.AuthActivity
+import com.example.zahwa_3tie.Home.Pertemuan_14.FourteenActivity
 import com.example.zahwa_3tie.Home.Pertemuan_4.FourthActivity
 import com.example.zahwa_3tie.Home.Pertemuan_5.fifthActivity
 import com.example.zahwa_3tie.Home.Pertemuan_7.SevenActivity
@@ -59,6 +60,10 @@ class HomeFragment : Fragment() {
         }
         binding.btnToninth.setOnClickListener {
             val intent = Intent(requireContext(), ninthActivity::class.java)
+            startActivity(intent)
+        }
+        binding.btnTofourteen.setOnClickListener {
+            val intent = Intent(requireContext(), FourteenActivity::class.java)
             startActivity(intent)
         }
         binding.btnLogout.setOnClickListener {
