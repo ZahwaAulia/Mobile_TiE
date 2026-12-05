@@ -148,7 +148,7 @@ class TabScanFragment : Fragment() {
                     imageAnalyzer
                 )
 
-            } catch (e: Exception) {
+            } catch (e: Exception)
                 Log.e("TabScan", "Gagal mulai kamera", e)
             }
 
