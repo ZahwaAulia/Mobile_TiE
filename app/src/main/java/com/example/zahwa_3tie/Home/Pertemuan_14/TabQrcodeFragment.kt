@@ -28,24 +28,16 @@ class TabQrcodeFragment : Fragment() {
         return binding.root
     }
 
-    override fun onViewCreated(
-        view: View,
-        savedInstanceState: Bundle?
-    ) {
-        super.onViewCreated(view, savedInstanceState)
-
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         binding.btnGenerate.setOnClickListener {
             val text = binding.edtQrInput.text.toString().trim()
-
             if (text.isEmpty()) return@setOnClickListener
-
             binding.ivQrCode.setImageBitmap(createQR(text))
         }
     }
 
     private fun createQR(text: String): Bitmap {
         val writer = QRCodeWriter()
-
         val matrix = writer.encode(
             text,
             BarcodeFormat.QR_CODE,
@@ -54,11 +46,7 @@ class TabQrcodeFragment : Fragment() {
             mapOf(EncodeHintType.CHARACTER_SET to "UTF-8")
         )
 
-        return Bitmap.createBitmap(
-            500,
-            500,
-            Bitmap.Config.RGB_565
-        ).apply {
+        return Bitmap.createBitmap(500, 500, Bitmap.Config.RGB_565).apply {
             for (x in 0 until 500) {
                 for (y in 0 until 500) {
                     setPixel(
