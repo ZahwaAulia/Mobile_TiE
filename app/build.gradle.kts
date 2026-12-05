@@ -46,12 +46,4 @@ dependencies {
     implementation("androidx.gridlayout:gridlayout:1.0.0")
     implementation ("com.github.bumptech.glide:glide:5.0.9")
     annotationProcessor ("com.github.bumptech.glide:compiler:5.0.9")
-    implementation("com.google.zxing:core:3.5.2")
-    // CameraX
-    implementation("androidx.camera:camera-camera2:1.3.3")
-    implementation("androidx.camera:camera-lifecycle:1.3.3")
-    implementation("androidx.camera:camera-view:1.3.3")
-
-// ML Kit untuk QR Code
-    implementation("com.google.mlkit:barcode-scanning:17.2.0")
 }
